@@ -21,7 +21,7 @@ DNS or Domain Name System is the protocol that maps IP addresses to their domain
 ### Syntax
 Domain names consist of labels that are separated by dots, each of which can contain up to 63 characters. The rightmost label is the top-level domain (TLD). Each label to the left of the TLD is known as a subdomain of the label to its right.
 
-For example, with the url https://my.champlain.edu/ "my" is a subdomain of "champlain" which is a domain under the top level domain ".com".
+For example, with the url https://my.champlain.edu/ "my" is a subdomain of "champlain" which is a domain under the top level domain ".edu".
 
 ### DNS Resolution
 DNS queries  sent to a DNS resolver, also known as a recursive resolver. The resolver receives a hostname and tracks down the corresponding IP address.
