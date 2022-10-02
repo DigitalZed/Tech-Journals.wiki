@@ -16,7 +16,9 @@ I verified this policy was being applied by logging into WKS01 as an Administrat
 
 ## Assessment Plan
 
-Overview
+[Network Diagram](https://drive.google.com/file/d/1NVSflrkW7Uz5VxoZdisdVrnMx4Gh_Uxl/view?usp=sharing)
+
+**Overview**
 * change the hostname and make a new local admin account on each computer
 * change the adapter to use LAN
 
