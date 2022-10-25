@@ -1,3 +1,5 @@
+[Netsh](https://learn.microsoft.com/en-us/windows-server/networking/technologies/netsh/netsh-contexts)
+
 ## Working Notes
 
 This week we set up a Windows Server Core 2019 machine to act as a file server.
@@ -19,5 +21,18 @@ Finally, I worked on mapping S:\ to the share that I'd just created \\FS01\Sales
 
 Once I had finished editing the OU I logged into wks02 to test it. I ran `gpudate /force` to ensure the new policy was in effect and then logged as Alice and Bob to make sure that Alice could view the S drive and Bob could not. 
 
+## Further Research
 
-tech-journal article exploring some of this lab’s topics further
+**Windows Server Core 2019**
+
+This is the operating system we installed in this lab and was the first time I used it. I did some more research on what it was and it's advantages over the GUI based Windows Server OS.
+
+Because Windows Server Core only uses the command line it consumes significantly less resources. This also leads it to have a smaller attack surface for cyber attacks. In addition, Microsoft updates this OS less so fewer restarts are required.
+
+The lack of a GUI is why a lot of these advantages exist but for some people no GUI is a big disadvantage. 
+
+
+**Network Shell (Netsh)**
+In this lab we ran a network shell to open the firewall on fs01 in order to manage the File Server. I did some more research into what a network shell is. 
+
+Netsh is a scripting utility for the command line that's used for display or modifying the network configuration of a computer. This utiltiy can be used to configure computers locally and remotely either via the command line or batch script. 
